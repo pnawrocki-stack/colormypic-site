@@ -2,7 +2,7 @@
 layout: default
 title: Get the app
 description: Turn any photo into a printable coloring page. Free to try on iPhone and Android.
-image: /assets/get/app-icon.png
+image: /assets/app-icon.png
 permalink: /get/
 ---
 
