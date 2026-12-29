@@ -22,9 +22,9 @@ permalink: /get/
 </style>
 
 <div class="get" id="get">
-  <img class="get-icon" src="/assets/get/app-icon.png" width="128" height="128" alt="ColorMyPic app icon">
-  <h2>Turn your photo into a coloring page</h2>
-  <p>Pick a photo, print the page, hand over the crayons. Free to try.</p>
+  <img class="get-icon" src="/assets/app-icon.png" width="128" height="128" alt="ColorMyPic app icon">
+  <h2>Turn any photo into a beautiful coloring page</h2>
+  <p>Print and enjoy. Free to try.</p>
   <div class="get-badges">
     <a class="get-apple" href="https://apps.apple.com/app/id6788884506"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store"></a>
     <a class="get-google" id="get-google" href="https://play.google.com/store/apps/details?id=com.pastimecode.colormypic"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play"></a>
