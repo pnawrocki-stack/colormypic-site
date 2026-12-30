@@ -1,10 +1,10 @@
 
 ## Turn any photo into a printable coloring page for meaningful screen-free time.
 
+# [Get the App](get.html)
+
 # Welcome
 We are happy to see you at the official home of ColorMyPic — the app that turns everyday photos into custom, printable coloring pages for screen-free fun.
-
-[Get the App](get.html)
 
 # Policies & Legal
 To read about how we protect your data and the rules of the app, please review our documents below:
